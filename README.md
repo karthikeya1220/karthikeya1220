@@ -146,12 +146,16 @@
 
 <div align="center">
 
-![GitHub Stats](https://denvercoder1-github-readme-stats.vercel.app/api?username=karthikeya1220&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
-![Top Langs](https://denvercoder1-github-readme-stats.vercel.app/api/top-langs/?username=karthikeya1220&layout=compact&theme=tokyonight&hide_border=true)
+![GitHub Stats](./profile/stats.svg)
+![Top Langs](./profile/top-langs.svg)
 
 <br/>
 
 ![GitHub Streak](https://github-readme-streak-stats-eight.vercel.app/?user=karthikeya1220&theme=tokyonight&hide_border=true)
+
+<br/>
+
+[![DevTrack rank](https://devtrack.live/api/badge/rank?user=karthikeya1220)](https://devtrack.live/u/karthikeya1220?utm_source=github&utm_medium=readme&utm_campaign=rank-badge)
 
 ### 📈 Contribution Graph
 
